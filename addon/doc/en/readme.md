@@ -1,6 +1,6 @@
-# Fire Alarm Voice Evacuation TTS
+# Multiple Fire Alarm NVDA Add-on
 
-Version 0.1.0, by Johnathon Wilcox.
+Version 0.2.0, by Johnathon Wilcox.
 
 Prototype NVDA add-on for fire alarm voice evacuation voices. Only each
 system's own voice will be included, not reviewers or building noise.
@@ -22,4 +22,4 @@ full synthesizer yet, and must never be used as a real fire alarm.
 
 Built with Muse from Meta (Angie), working with Johnathon Wilcox.
 GitHub collaboration has been requested; GitHub Copilot had not been used
-to build this add-on as of version 0.1.0.
+to build this add-on as of version 0.2.0.
